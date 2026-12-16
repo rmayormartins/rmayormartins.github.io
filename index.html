@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ramon Mayor Martins · Ph.D.</title>
-<meta name="description" content="Personal page of Ramon Mayor Martins, Ph.D. · Associate Professor at IFSC São José Campus · Telecommunications Engineering · Research in AI, Computing Education, Telecom and Signal Processing">
+<meta name="description" content="Personal page of Ramon Mayor Martins, Ph.D. · Associate Professor at IFSC São José Campus · Telecommunications Engineering · Research in Biomedical AI, Assistive AI, SDR, Space Communications and Education">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -426,6 +426,35 @@ section { margin-bottom: 50px; }
 }
 .lab-card:hover .lc-foot .cta { color: var(--accent-deep); }
 
+/* ===== RESEARCH LINES ===== */
+.res-list { border: 1px solid var(--line); }
+.res-lane {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 32px;
+  padding: 24px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.res-lane:last-child { border-bottom: none; }
+.res-lane .ln {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 10px; color: var(--text-mute);
+  letter-spacing: 0.1em; text-transform: uppercase;
+}
+.res-lane .ln::before { content: ''; width: 8px; height: 8px; background: var(--lane, var(--accent)); }
+.res-lane h4 {
+  font-size: 17px; font-weight: 700; line-height: 1.25;
+  color: var(--text-strong); letter-spacing: -0.01em;
+  margin: 8px 0 8px;
+}
+.res-lane .about { font-size: 12px; color: var(--text-mute); margin: 0; }
+.res-items { list-style: none; margin: 0; padding: 0; }
+.res-items li { padding: 10px 0; border-bottom: 1px dotted var(--line-dot); font-size: 12px; }
+.res-items li:first-child { padding-top: 0; }
+.res-items li:last-child { border-bottom: none; padding-bottom: 0; }
+.res-items b { color: var(--text-strong); font-weight: 600; }
+.res-items .info { display: block; font-size: 11px; color: var(--text-mute); margin-top: 2px; }
+
 /* ===== CARD GRID (site map) ===== */
 .card-grid {
   display: grid;
@@ -611,6 +640,7 @@ section { margin-bottom: 50px; }
   .hero .name { font-size: 32px; }
   .lab-card { padding: 22px 20px 18px; }
   .lab-card .lc-list { grid-template-columns: 1fr; }
+  .res-lane { grid-template-columns: 1fr; gap: 18px; padding: 20px 18px; }
 }
 
 /* ===== COLLAPSIBLE SECTIONS ===== */
@@ -696,25 +726,29 @@ section.fold.collapsed > .sec-head .meta::after { content: " · click to expand"
   </div>
 
   <p class="page-lede">
-    <strong>Postdoctoral research in Educational Games</strong> at the
-    <a href="https://ufsc.br" target="_blank">Universidade Federal de Santa Catarina</a> (2026).
-    <strong>Ph.D. in Computer Science</strong> from
-    <a href="https://ufsc.br" target="_blank">Universidade Federal de Santa Catarina</a> (2024) and
+    <strong>Ph.D. in Computer Science</strong>, in the field of Artificial Intelligence (2024), with a completed
+    <strong>postdoc in Educational Technology</strong> and an ongoing
+    <strong>postdoc in Electrical Engineering</strong>, in Space Communications, all at the
+    <a href="https://ufsc.br" target="_blank">Universidade Federal de Santa Catarina</a> (UFSC).
     <strong>M.Sc. in Telecommunications</strong> from
-    <a href="https://www.inatel.br" target="_blank">Instituto Nacional de Telecomunicações</a> (2014).
-    Also holds postgraduate certificates in Systems Engineering, Computer Networks and Telecommunications,
-    plus a Professional MBA in Systems Analysis &amp; Telecommunications.
+    <a href="https://www.inatel.br" target="_blank">Instituto Nacional de Telecomunicações</a> (2014) and
     B.Eng. in Electrical Engineering (Telematics &amp; Telecom) from
     <a href="https://www.unisul.br" target="_blank">Universidade do Sul de Santa Catarina</a> (2010).
+    Also holds postgraduate certificates in Systems Engineering, Computer Networks and Telecommunications,
+    plus a Professional MBA in Systems Analysis &amp; Telecommunications.
+  </p>
+  <p class="page-lede">
     Since 2016, Associate Professor of Telecommunications at
     <a href="https://www.ifsc.edu.br/" target="_blank">Instituto Federal de Santa Catarina</a>,
-    São José Campus.
+    São José Campus, where he coordinates Research and Innovation (2025 to 2027).
+    Working with artificial intelligence since 2011. Current research:
+    <a href="#research">biomedical AI, assistive AI, telecom and SDR, space communications, and education</a>.
   </p>
 
   <div class="meta-bar">
     <div>tenure: <b>04/2016+</b></div>
     <div>Ph.D.: <b>UFSC · 2024</b></div>
-    <div>post-doc: <b>UFSC · 2025+</b></div>
+    <div>post-doc: <b>UFSC SpaceLab · 2026+</b></div>
     <div>callsign: <b>PU4MAY</b></div>
     <div style="margin-left: auto;" class="ok">station online</div>
   </div>
@@ -859,10 +893,95 @@ section.fold.collapsed > .sec-head .meta::after { content: " · click to expand"
     </div>
   </section>
 
-  <!-- ========== 02 PROFILES ========== -->
+  <!-- ========== 02 RESEARCH ========== -->
+  <section id="research" class="fold collapsed">
+    <div class="sec-head" role="button" tabindex="0" aria-expanded="false">
+      <h3><span class="num">02.</span> Research <span class="slash">/</span><span class="en">current lines</span></h3>
+      <div class="meta"><b>5</b> active lines</div>
+    </div>
+
+    <div class="res-list">
+
+      <div class="res-lane" style="--lane: var(--c1);">
+        <div>
+          <div class="ln">line 01</div>
+          <h4>Biomedical AI</h4>
+          <p class="about">Deep learning on biomedical signals and images, from wavelet preprocessing to attention models, to support clinical screening.</p>
+        </div>
+        <ul class="res-items">
+          <li><b>Anxiety detection in EEG.</b> Wavelet scalograms combined with EEG-Conformer.<span class="info">principal investigator · PISJE4784-2026</span></li>
+          <li><b>Breast ultrasound.</b> Classification of findings with Vision Transformer, Mamba and multiresolution transforms.<span class="info">principal investigator · PISJE4884-2026</span></li>
+          <li><b>Mammography.</b> Wavelet pooling and dual-branch networks with CBAM and ROI extraction for mammogram classification.<span class="info">principal investigator · 2025 to 2026 · <a href="https://doi.org/10.14209/sbrt.2026.1571278479" target="_blank">paper, SBrT 2026</a></span></li>
+          <li><b>ECG.</b> First-level classification of cardiac disorders with wavelet scalograms and Convolutional Vision Transformer, on the PTB-XL dataset.<span class="info">undergraduate thesis supervision</span></li>
+        </ul>
+      </div>
+
+      <div class="res-lane" style="--lane: var(--c2);">
+        <div>
+          <div class="ln">line 02</div>
+          <h4>Assistive AI</h4>
+          <p class="about">Low-cost assistive technology for communication, digital access and inclusive education.</p>
+        </div>
+        <ul class="res-items">
+          <li><b>EyeTrack.</b> Gaze-controlled communication board for people with tetraplegia and other severe motor disabilities.<span class="info">principal investigator · PISJE5171-2026</span></li>
+          <li><b>PICTO.lab.</b> Augmentative and alternative communication boards personalized by AI, with open pictograms.<span class="info">collaborator · PISJE5176-2026</span></li>
+          <li><b>HeadMouse IFSC.</b> Wireless wearable mouse driven by head movement and intentional blinks.<span class="info">collaborator · PISJE5225-2026 · <a href="https://github.com/ifsc-sj-tec-assistiva/HeadMouseIFSC" target="_blank">code</a></span></li>
+          <li><b>sistema-pei.</b> AI-assisted drafting of individualized education plans for special education.<span class="info"><a href="https://github.com/rmayormartins/sistema-pei" target="_blank">code</a></span></li>
+        </ul>
+      </div>
+
+      <div class="res-lane" style="--lane: var(--c3);">
+        <div>
+          <div class="ln">line 03</div>
+          <h4>Telecom &amp; SDR</h4>
+          <p class="about">Software-defined radio and machine learning for telecommunications networks.</p>
+        </div>
+        <ul class="res-items">
+          <li><b>IFSC SDR.</b> Web receiver for HF, VHF and UHF with RTL-SDR, tuned from the browser.<span class="info">in development · <a href="https://rmayormartins.github.io/ifsc-sdr/" target="_blank">page</a></span></li>
+          <li><b>IoT botnet detection.</b> Lightweight models for edge devices, tested on malware families left out of training.<span class="info"><a href="https://doi.org/10.14209/sbrt.2026.1571299107" target="_blank">paper, SBrT 2026</a></span></li>
+          <li><b>Smishing detection.</b> Natural language processing to identify fraudulent SMS messages.<span class="info">principal investigator · PISJE4939-2026</span></li>
+        </ul>
+      </div>
+
+      <div class="res-lane" style="--lane: var(--c5);">
+        <div>
+          <div class="ln">line 04</div>
+          <h4>Space Communications</h4>
+          <p class="about">Ground segment for CubeSats: signal reception, decoding and telemetry.</p>
+        </div>
+        <ul class="res-items">
+          <li><b>Postdoc at SpaceLab, UFSC.</b> Communications and signal processing for the FloripaSat-2 ground segment, in the Graduate Program in Electrical Engineering (PPGEEL).<span class="info">08/2026 to 08/2027</span></li>
+          <li><b>Telemetry dashboards.</b> Decoding of satellites from the SatNOGS network, including the GOLDS-UFSC and FloripaSat layouts.<span class="info"><a href="https://rmayormartins.github.io/spacelab-dashboard/" target="_blank">spacelab-dashboard</a> · <a href="https://rmayormartins.github.io/spacelab-golds/" target="_blank">spacelab-golds</a> · <a href="https://rmayormartins.github.io/ifsc-sat/" target="_blank">ifsc-sat</a></span></li>
+          <li><b>Ground station IFSC-389.</b> SatNOGS station at the São José Campus for CubeSats and small satellites in low Earth orbit.<span class="info"><a href="https://network.satnogs.org/stations/389/" target="_blank">station page</a></span></li>
+        </ul>
+      </div>
+
+      <div class="res-lane" style="--lane: var(--c4);">
+        <div>
+          <div class="ln">line 05</div>
+          <h4>Education</h4>
+          <p class="about">How people learn AI and programming, and how games and digital tools can support them.</p>
+        </div>
+        <ul class="res-items">
+          <li><b>Machine learning in K-12.</b> Course design and learning assessment for middle and high school.<span class="info"><a href="https://doi.org/10.1145/3749993" target="_blank">paper, ACM TOCE</a></span></li>
+          <li><b>ProgCTQ.</b> Instrument to assess critical thinking in programming education.<span class="info"><a href="https://doi.org/10.5753/wei.2026.21855" target="_blank">paper, WEI 2026</a></span></li>
+          <li><b>Digital emotional competence.</b> Dimensions and assessment for students in the early years of basic education.<span class="info">researcher · UFSC</span></li>
+          <li><b>Games against bullying.</b> Scoping review of game-based interventions in schools.<span class="info"><a href="https://doi.org/10.1590/2175-6236147398vs01" target="_blank">paper, Educação &amp; Realidade, 2026</a></span></li>
+          <li><b>ENEM essay scoring.</b> AI for grading essays and giving feedback as an educational tool.<span class="info">collaborator · PISJE4636-2025 · <a href="https://github.com/rmayormartins/IFSC-corretor-enem" target="_blank">code</a></span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p style="font-size: 11px; color: var(--text-mute); margin-top: 14px; text-align: right;">
+      roles, projects and groups at <a href="./current.html">Current Status</a> →
+    </p>
+  </section>
+
+  <!-- ========== 03 PROFILES ========== -->
   <section id="profiles" class="fold collapsed">
     <div class="sec-head" role="button" tabindex="0" aria-expanded="false">
-      <h3><span class="num">02.</span> Profiles <span class="slash">/</span><span class="en">academic &amp; professional</span></h3>
+      <h3><span class="num">03.</span> Profiles <span class="slash">/</span><span class="en">academic &amp; professional</span></h3>
       <div class="meta">external links</div>
     </div>
 
@@ -933,10 +1052,10 @@ section.fold.collapsed > .sec-head .meta::after { content: " · click to expand"
     </div>
   </section>
 
-  <!-- ========== 03 EXPLORE ========== -->
+  <!-- ========== 04 EXPLORE ========== -->
   <section id="explore" class="fold collapsed">
     <div class="sec-head" role="button" tabindex="0" aria-expanded="false">
-      <h3><span class="num">03.</span> Explore <span class="slash">/</span><span class="en">internal pages</span></h3>
+      <h3><span class="num">04.</span> Explore <span class="slash">/</span><span class="en">internal pages</span></h3>
       <div class="meta">site · go deeper</div>
     </div>
 
@@ -974,10 +1093,10 @@ section.fold.collapsed > .sec-head .meta::after { content: " · click to expand"
     </div>
   </section>
 
-  <!-- ========== 04 AWARDS ========== -->
+  <!-- ========== 05 AWARDS ========== -->
   <section id="awards" class="fold collapsed">
     <div class="sec-head" role="button" tabindex="0" aria-expanded="false">
-      <h3><span class="num">04.</span> Selected awards <span class="slash">/</span><span class="en">honors &amp; certifications</span></h3>
+      <h3><span class="num">05.</span> Selected awards <span class="slash">/</span><span class="en">honors &amp; certifications</span></h3>
       <div class="meta">international · national</div>
     </div>
 
@@ -1025,10 +1144,10 @@ section.fold.collapsed > .sec-head .meta::after { content: " · click to expand"
     </p>
   </section>
 
-  <!-- ========== 05 CONTACT ========== -->
+  <!-- ========== 06 CONTACT ========== -->
   <section id="contact-block" class="fold collapsed">
     <div class="sec-head" role="button" tabindex="0" aria-expanded="false">
-      <h3><span class="num">05.</span> Contact <span class="slash">/</span><span class="en">drop a line</span></h3>
+      <h3><span class="num">06.</span> Contact <span class="slash">/</span><span class="en">drop a line</span></h3>
       <div class="meta">official channels</div>
     </div>
 
@@ -1121,10 +1240,14 @@ document.querySelectorAll('section.fold > .sec-head').forEach(function(h){
   h.addEventListener('click', t);
   h.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); t(); } });
 });
-if (location.hash) {
+function openHash(){
+  if (!location.hash) return;
   var tgt=document.querySelector(location.hash+'.fold');
   if (tgt) { tgt.classList.remove('collapsed'); tgt.querySelector('.sec-head').setAttribute('aria-expanded','true'); }
 }
+openHash();
+window.addEventListener('hashchange', openHash);
+document.querySelectorAll('a[href^="#"]').forEach(function(l){ l.addEventListener('click', function(){ setTimeout(openHash, 0); }); });
 </script>
 </body>
 </html>
