@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Academic Dashboard — Ramon Mayor Martins</title>
+<title>Academic Dashboard · Ramon Mayor Martins</title>
 <meta name="description" content="Painel acadêmico de Ramon Mayor Martins, Ph.D. · IFSC Câmpus São José">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,7 +75,7 @@ a:hover {
 ::selection { background: var(--accent); color: #fff; }
 
 /* ===================================================================
-   LAYOUT — sidebar + main (modernist)
+   LAYOUT: sidebar + main (modernist)
    =================================================================== */
 
 .layout {
@@ -586,6 +586,9 @@ table.modtable td.kk {
    RESPONSIVE
    =================================================================== */
 
+.grid-3 > *, .grid-asym-3 > * { min-width: 0; }
+.sup-list .sup-item { grid-template-columns: 52px 1fr auto; gap: 10px; }
+
 @media (max-width: 1100px) {
   .layout { grid-template-columns: 200px 1fr; gap: 35px; padding: 40px 28px; }
   .kpi-grid { grid-template-columns: repeat(3, 1fr); }
@@ -608,6 +611,10 @@ table.modtable td.kk {
   .grid-2, .grid-3, .grid-4, .grid-asym-2, .grid-asym-3 { grid-template-columns: 1fr; }
   .tl-item { grid-template-columns: 95px 1fr; gap: 14px; }
   .sup-item { grid-template-columns: 70px 1fr auto; gap: 10px; }
+  table.modtable { table-layout: fixed; font-size: 11px; }
+  table.modtable th:nth-child(1) { width: 60px !important; }
+  table.modtable th:nth-child(2) { width: 118px !important; }
+  table.modtable th, table.modtable td, table.modtable td.k, table.modtable td.kk { padding-left: 4px; padding-right: 4px; white-space: normal; overflow-wrap: break-word; }
 }
 </style>
 </head>
@@ -656,37 +663,37 @@ table.modtable td.kk {
 
     <div class="head-row">
       <div class="back"><a href="https://rmayormartins.github.io/">← back</a></div>
-      <div style="font-size: 11px; color: var(--text-low);">v3.0 · last build <b id="bd">—</b></div>
+      <div style="font-size: 11px; color: var(--text-low);">v3.1 · last build <b id="bd">·</b></div>
     </div>
 
     <h2 class="page-title">Academic Dashboard</h2>
     <p class="page-lede">
-      Painel acadêmico consolidado de <strong>Ramon Mayor Martins, Ph.D.</strong> — ensino, pesquisa, orientações, bancas, projetos, prêmios e participações editoriais — janela 2014 → 2026.
+      Painel acadêmico consolidado de <strong>Ramon Mayor Martins, Ph.D.</strong>: ensino, pesquisa, orientações, bancas, projetos, prêmios e participações editoriais. Janela 2014 → 2026, com base no Currículo Lattes de 17/12/2026.
     </p>
 
     <div class="meta-bar">
       <div>window: <b>2014 → 2026</b></div>
       <div>servidor: <b>2016+</b></div>
       <div>doutorado: <b>UFSC · 2024</b></div>
-      <div>pós-doc: <b>UFSC · 2025+</b></div>
+      <div>pós-doc: <b>UFSC SpaceLab · 2026+</b></div>
       <div style="margin-left: auto;" class="ok">live</div>
     </div>
 
     <!-- ========== KPI GRID ========== -->
     <div class="kpi-grid">
-      <div class="kpi"><div class="lbl">produção total</div><div class="val" id="kpi-prod">—</div><div class="sub">artigos · livros · cap · sw</div></div>
-      <div class="kpi"><div class="lbl">qualis A1</div><div class="val" id="kpi-a1">—</div><div class="sub">veículos topo</div></div>
-      <div class="kpi"><div class="lbl">orientações</div><div class="val" id="kpi-sup">—</div><div class="sub">grad + pós</div></div>
-      <div class="kpi"><div class="lbl">bancas</div><div class="val" id="kpi-banca">—</div><div class="sub">grad + pós</div></div>
-      <div class="kpi"><div class="lbl">projetos</div><div class="val" id="kpi-proj">—</div><div class="sub">pesquisa + extensão</div></div>
-      <div class="kpi"><div class="lbl">peer review</div><div class="val" id="kpi-ad">—</div><div class="sub">editais · revistas · TPCs</div></div>
+      <div class="kpi"><div class="lbl">produção total</div><div class="val" id="kpi-prod">109</div><div class="sub">artigos · livros · cap · sw</div></div>
+      <div class="kpi"><div class="lbl">qualis A1</div><div class="val" id="kpi-a1">9</div><div class="sub">publicados · +2 submetidos</div></div>
+      <div class="kpi"><div class="lbl">orientações</div><div class="val" id="kpi-sup">66</div><div class="sub">grad + pós + IC</div></div>
+      <div class="kpi"><div class="lbl">bancas</div><div class="val" id="kpi-banca">89</div><div class="sub">grad + pós</div></div>
+      <div class="kpi"><div class="lbl">projetos</div><div class="val" id="kpi-proj">40</div><div class="sub">pesquisa + extensão</div></div>
+      <div class="kpi"><div class="lbl">peer review</div><div class="val" id="kpi-ad">70+</div><div class="sub">editais · revistas · TPCs</div></div>
     </div>
 
     <!-- ========== 01 ENSINO ========== -->
     <section id="ensino">
       <div class="sec-head">
         <h3><span class="num">01.</span> Ensino <span class="slash">/</span><span class="en">teaching</span></h3>
-        <div class="meta"><b>19</b> disciplinas únicas · <b>6</b> cursos</div>
+        <div class="meta"><b>24</b> disciplinas únicas · <b>7</b> cursos</div>
       </div>
 
       <div class="grid-asym-2" style="margin-bottom: 18px;">
@@ -700,13 +707,13 @@ table.modtable td.kk {
         </div>
         <div class="panel">
           <div class="panel-head">
-            <div class="panel-title">semestre atual <b>· 2026.1</b></div>
+            <div class="panel-title">ano letivo <b>· 2026</b></div>
             <div class="panel-tag live">running</div>
           </div>
-          <p class="panel-sub">disciplinas ministradas neste semestre</p>
+          <p class="panel-sub">disciplinas ministradas em 2026</p>
           <div class="card-grid">
-            <div class="card"><div class="top"><span>FIC EAD</span><span class="ok">running</span></div><h4>História da IA</h4><div class="meta">FIC EAD IA Generativa · 20h · 20/04 → 05/05</div><div class="id">HIA112101</div></div>
-            <div class="card"><div class="top"><span>FIC EAD</span><span class="ok">running</span></div><h4>IA na Educação</h4><div class="meta">co-docência com Jesué · 40h</div><div class="id">AIE112101</div></div>
+            <div class="card"><div class="top"><span>FIC EAD</span><span>2026.1</span></div><h4>História da IA</h4><div class="meta">FIC EAD IA Generativa · 20h · 20/04 → 05/05</div><div class="id">HIA112101</div></div>
+            <div class="card"><div class="top"><span>FIC EAD</span><span>2026.1</span></div><h4>IA na Educação</h4><div class="meta">co-docência com Jesué · 40h</div><div class="id">AIE112101</div></div>
             <div class="card"><div class="top"><span>ENG TELECOM</span><span class="ok">running</span></div><h4>TCC</h4><div class="meta">Trabalho de Conclusão de Curso</div><div class="id">TCC290008</div></div>
             <div class="card"><div class="top"><span>ENG TELECOM</span><span class="ok">running</span></div><h4>Projeto Integrador III</h4><div class="meta">Engenharia de Telecomunicações</div><div class="id">PJI29008</div></div>
             <div class="card"><div class="top"><span>ADS</span><span class="ok">running</span></div><h4>ICD &amp; ML</h4><div class="meta">Intro Ciência de Dados &amp; Aprendizado de Máquina</div><div class="id">ICD786205</div></div>
@@ -717,10 +724,10 @@ table.modtable td.kk {
       <div class="panel">
         <div class="panel-head">
           <div class="panel-title">disciplina × nº de semestres ministrados</div>
-          <div class="panel-tag">history · 2015—2026</div>
+          <div class="panel-tag">history · 2015 → 2026</div>
         </div>
         <p class="panel-sub">recorrência histórica das disciplinas no período · ordenado por frequência</p>
-        <div class="chart-box tall"><canvas id="chartSubjects"></canvas></div>
+        <div class="chart-box tall" style="height: 520px;"><canvas id="chartSubjects"></canvas></div>
       </div>
     </section>
 
@@ -734,19 +741,19 @@ table.modtable td.kk {
       <div class="grid-asym-3" style="margin-bottom: 18px;">
         <div class="panel">
           <div class="panel-head"><div class="panel-title">composição da produção</div><div class="panel-tag">type</div></div>
-          <p class="panel-sub">por tipologia · artigos · livros · cap. · tutoriais · relatórios · sw</p>
+          <p class="panel-sub">por tipologia · além destes, 14 apresentações e 4 relatórios técnicos</p>
           <div class="chart-box"><canvas id="chartProdType"></canvas></div>
         </div>
         <div class="panel">
           <div class="panel-head"><div class="panel-title">estratificação Qualis</div><div class="panel-tag">capes</div></div>
-          <p class="panel-sub">distribuição dos veículos segundo Qualis CAPES</p>
+          <p class="panel-sub">artigos publicados, segundo o Qualis CAPES do veículo</p>
           <div class="chart-box"><canvas id="chartQualis"></canvas></div>
         </div>
         <div class="panel">
           <div class="panel-head"><div class="panel-title">periódicos A1 · destaque</div><div class="panel-tag">flagship</div></div>
           <p class="panel-sub">veículos topo · qualis A1</p>
           <ul class="dl" style="margin-top: 6px;">
-            <li><span class="k">ACM TOCE</span><span class="v accent">×3</span></li>
+            <li><span class="k">ACM TOCE</span><span class="v accent">×2</span></li>
             <li><span class="k">INFEDU · Vilnius</span><span class="v accent">×5</span></li>
             <li><span class="k">IJAIED · Springer</span><span class="v">×1</span></li>
             <li><span class="k">Educação &amp; Realidade</span><span class="v">×1</span></li>
@@ -758,7 +765,7 @@ table.modtable td.kk {
 
       <div class="panel">
         <div class="panel-head"><div class="panel-title">produção × ano · trajetória</div><div class="panel-tag">timeline</div></div>
-        <p class="panel-sub">evolução temporal · escalada do programa de pesquisa pós-doutorado</p>
+        <p class="panel-sub">artigos, livros e capítulos publicados por ano</p>
         <div class="chart-box tall"><canvas id="chartYears"></canvas></div>
       </div>
     </section>
@@ -790,6 +797,7 @@ table.modtable td.kk {
             <span class="s3">App Inventor</span>
             <span class="s3">Avaliação Automatizada</span>
             <span class="s3">Ética em IA</span>
+            <span class="s3">Tecnologia Assistiva</span>
             <span class="s2">Redes Neurais Artificiais</span>
             <span class="s2">Convolutional Vision Transformer</span>
             <span class="s2">EEG / ECG</span>
@@ -798,6 +806,8 @@ table.modtable td.kk {
             <span class="s2">CBAM</span>
             <span class="s2">IRT / Psicometria</span>
             <span class="s2">Jogos Sérios</span>
+            <span class="s2">Comunicações Espaciais</span>
+            <span class="s2">Competência Emocional Digital</span>
             <span class="s2">Random Forest · SVM · KNN</span>
             <span class="s1">Naive Bayes</span>
             <span class="s1">Cluster K-Means</span>
@@ -818,7 +828,7 @@ table.modtable td.kk {
             <li><span class="k">GPSIA · IFSC</span><span class="v accent">líder · 2025</span></li>
             <li><span class="k">G. Ciência e Gestão de Dados · IFSC</span><span class="v accent">vice · 2024</span></li>
             <li><span class="k">Pesq. Sist. Telecom · IFSC</span><span class="v">membro · 2016</span></li>
-            <li><span class="k">GPET · UNILAB</span><span class="v">membro · 2024</span></li>
+            <li><span class="k">GPET · UNILAB</span><span class="v">egresso · 2025</span></li>
             <li><span class="k">G. Qualidade de Software · UFSC</span><span class="v">egresso · 2024</span></li>
           </ul>
           <div class="panel-title" style="margin-top: 18px;">macroáreas</div>
@@ -841,22 +851,24 @@ table.modtable td.kk {
       </div>
 
       <div class="grid-4" style="margin-bottom: 18px;">
-        <div class="stat-tile"><div class="num">16</div><div class="lbl">pesquisa · total</div><div class="sub">desde 2016</div></div>
-        <div class="stat-tile"><div class="num">8</div><div class="lbl">extensão · total</div><div class="sub">desde 2016</div></div>
-        <div class="stat-tile"><div class="num">3</div><div class="lbl">pesquisa · ativos</div><div class="sub">2025—2026</div></div>
-        <div class="stat-tile"><div class="num">2</div><div class="lbl">extensão · ativos</div><div class="sub">2025</div></div>
+        <div class="stat-tile"><div class="num">28</div><div class="lbl">pesquisa · total</div><div class="sub">inclui desenvolvimento</div></div>
+        <div class="stat-tile"><div class="num">12</div><div class="lbl">extensão · total</div><div class="sub">desde 2016</div></div>
+        <div class="stat-tile"><div class="num">7</div><div class="lbl">pesquisa · ativos</div><div class="sub">2026</div></div>
+        <div class="stat-tile"><div class="num">2</div><div class="lbl">extensão · realizados</div><div class="sub">2026</div></div>
       </div>
 
       <div class="grid-2">
         <div class="panel">
           <div class="panel-head"><div class="panel-title">projetos ativos <b>· in flight</b></div><div class="panel-tag live">running</div></div>
-          <p class="panel-sub">em execução em 2025—2026</p>
+          <p class="panel-sub">em execução em dezembro de 2026</p>
           <div class="card-grid">
-            <div class="card"><div class="top"><span>PESQUISA · PIBIT-AF</span><span class="ok">running</span></div><h4>IA · Mamografia</h4><div class="meta">Detecção primária de nódulos · co-orient. Elen Lobato.</div><div class="id">PISJE4218-2025</div></div>
-            <div class="card"><div class="top"><span>PESQUISA · FLUXO</span><span class="ok">running</span></div><h4>Mobilidade Urbana</h4><div class="meta">Sustentabilidade no transporte coletivo · regiões metropolitanas.</div><div class="id">PISJE4460-2024</div></div>
-            <div class="card"><div class="top"><span>UFSC · CEPSH</span><span class="ok">approved</span></div><h4>ProgCTQ · Pensamento Crítico</h4><div class="meta">Avaliação no ensino de programação · CAAE 84019224.4.0000.0121</div><div class="id">PARECER 7.320.427</div></div>
-            <div class="card"><div class="top"><span>EXTENSÃO · PROEX</span><span class="ok">running</span></div><h4>Playground IA</h4><div class="meta">Imersão tecnológica para estudantes — IA na educação básica.</div><div class="id">PJ169-2025</div></div>
-            <div class="card"><div class="top"><span>EXTENSÃO · PROEX</span><span class="ok">running</span></div><h4>Despertar para Tecnologia</h4><div class="meta">Criando jogos com Arduino · co-coordenação.</div><div class="id">PJ170-2025</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PIBIC</span><span class="ok">running</span></div><h4>EEG · Ansiedade</h4><div class="meta">Escalogramas wavelet e EEG-Conformer · coordenador.</div><div class="id">PISJE4784-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PIBIC-EM</span><span class="ok">running</span></div><h4>Ultrassom mamário</h4><div class="meta">Vision Transformer, Mamba e transformadas multirresolução · coordenador.</div><div class="id">PISJE4884-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PIBITI</span><span class="ok">running</span></div><h4>Detecção de Smishing</h4><div class="meta">SMS fraudulentos com processamento de linguagem natural · coordenador.</div><div class="id">PISJE4939-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PROPPI/DAE</span><span class="ok">running</span></div><h4>EyeTrack</h4><div class="meta">Prancha de comunicação controlada pelo olhar · coordenador.</div><div class="id">PISJE5171-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PROPPI/DAE</span><span class="ok">running</span></div><h4>PICTO.lab</h4><div class="meta">Pranchas de CAA personalizadas por IA · integrante.</div><div class="id">PISJE5176-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · PROPPI/DAE</span><span class="ok">running</span></div><h4>HeadMouse IFSC</h4><div class="meta">Mouse vestível por movimento da cabeça e piscadas · integrante.</div><div class="id">PISJE5225-2026</div></div>
+            <div class="card"><div class="top"><span>PESQUISA · UFSC</span><span class="ok">running</span></div><h4>Competência Emocional Digital</h4><div class="meta">Dimensões e avaliação nos anos iniciais · integrante.</div><div class="id">coord. Daniela Ramos</div></div>
           </div>
         </div>
 
@@ -865,11 +877,26 @@ table.modtable td.kk {
           <p class="panel-sub">total histórico</p>
           <div class="chart-box"><canvas id="chartProj"></canvas></div>
 
+          <div class="panel-title" style="margin-top: 22px;">encerrados · 2025 e 2026</div>
+          <ul class="dl" style="margin-top: 6px;">
+            <li><span class="k">Mamografia · nódulos</span><span class="v">PISJE4218-2025</span></li>
+            <li><span class="k">Correção de redações ENEM com IA</span><span class="v">PISJE4636-2025</span></li>
+            <li><span class="k">Transporte coletivo · sustentabilidade</span><span class="v">PISJE4460-2024</span></li>
+            <li><span class="k">ProgCTQ · Pensamento Crítico</span><span class="v">CEPSH 7.320.427</span></li>
+            <li><span class="k">23ª SNCT · 8ª MCC · Ciência delas</span><span class="v">EV055-2026</span></li>
+            <li><span class="k">Vem pro IFSC</span><span class="v">PJ132-2026</span></li>
+            <li><span class="k">Playground de IA</span><span class="v">PJ169-2025</span></li>
+            <li><span class="k">Despertar para a Tecnologia</span><span class="v">PJ170-2025</span></li>
+            <li><span class="k">22ª SNCT · apoio</span><span class="v">PJ377-2025</span></li>
+          </ul>
+
           <div class="panel-title" style="margin-top: 22px;">sistemas on-the-fly</div>
           <ul class="dl" style="margin-top: 6px;">
             <li><span class="k">TELECOM-TOOLS</span><a href="https://rmayormartins.github.io/telecom-tools/" target="_blank" class="v accent">▶ launch</a></li>
             <li><span class="k">IA-TOOLS</span><a href="https://rmayormartins.github.io/ia-tools/" target="_blank" class="v accent">▶ launch</a></li>
             <li><span class="k">SatNOGS · IFSC-389</span><a href="https://network.satnogs.org/stations/389/" target="_blank" class="v accent">▶ ground station</a></li>
+            <li><span class="k">IFSC SDR</span><a href="https://rmayormartins.github.io/ifsc-sdr/" target="_blank" class="v accent">▶ launch</a></li>
+            <li><span class="k">IFSC SAT</span><a href="https://rmayormartins.github.io/ifsc-sat/" target="_blank" class="v accent">▶ launch</a></li>
             <li><span class="k">SDR-IFSC · webSDR</span><a href="https://sdr.sj.ifsc.edu.br/" target="_blank" class="v accent">▶ receiver</a></li>
             <li><span class="k">HuggingFace Spaces</span><a href="https://huggingface.co/rmayormartins" target="_blank" class="v accent">▶ spaces</a></li>
           </ul>
@@ -887,7 +914,7 @@ table.modtable td.kk {
       <div class="grid-2" style="margin-bottom: 18px;">
         <div class="panel">
           <div class="panel-head"><div class="panel-title">orientações &amp; coorientações × ano</div><div class="panel-tag">stack</div></div>
-          <p class="panel-sub">graduação · pós-graduação</p>
+          <p class="panel-sub">TCC · pós-graduação · iniciação científica</p>
           <div class="chart-box"><canvas id="chartSupYears"></canvas></div>
         </div>
         <div class="panel">
@@ -899,40 +926,48 @@ table.modtable td.kk {
 
       <div class="grid-3">
         <div class="panel">
-          <div class="panel-head"><div class="panel-title">tcc · em andamento</div><div class="panel-tag live">running</div></div>
+          <div class="panel-head"><div class="panel-title">tcc · concluídos em 2026</div><div class="panel-tag">done</div></div>
           <p class="panel-sub">Engenharia de Telecomunicações</p>
           <div class="sup-list" style="margin-top: 10px;">
-            <div class="sup-item"><span class="yr">2026.1</span><span class="nm">Beatriz Paz Faria · Mamografia · Wavelet+CBAM+ROI</span><span class="lvl">orient.</span></div>
-            <div class="sup-item"><span class="yr">2026.1</span><span class="nm">Jamilly Pinheiro · ECG · Scalogramas + CvT</span><span class="lvl">co-or.</span></div>
-            <div class="sup-item"><span class="yr">2026.1</span><span class="nm">Joana · Ultrassom mamário · CvT</span><span class="lvl">co-or.</span></div>
-            <div class="sup-item"><span class="yr">2026.1</span><span class="nm">Julia · EEG &amp; Ansiedade · EEG-Conformer</span><span class="lvl">co-or.</span></div>
-            <div class="sup-item"><span class="yr">2025.1</span><span class="nm">Deivid Frederico · CubeSat FloripaSat-I</span><span class="lvl">orient.</span></div>
-            <div class="sup-item"><span class="yr">2025.1</span><span class="nm">Matheus Pires · GS IFSC-SJ · SatNOGS+TinyGS</span><span class="lvl">orient.</span></div>
-            <div class="sup-item"><span class="yr">2024.2</span><span class="nm">Irla Fonseca · QRS · Wavelet</span><span class="lvl">co-or.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Beatriz Paz Faria · Mamografia · Wavelet, CNN e Swin</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Jamilly Pinheiro · ECG · Escalogramas e CvT</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Joana da Silva · Ultrassom mamário · CNN e Wavelet</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Júlia Steinbach · EEG e ansiedade · EEG-Conformer</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Irla Fonseca · Complexo QRS · Wavelet</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Matheus Pires · GS IFSC-SJ · SatNOGS e TinyGS</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Deivid Frederico · CubeSat FUNcube-1 · SatNOGS</span><span class="lvl">orient.</span></div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-head"><div class="panel-title">pós-graduação · em andamento</div><div class="panel-tag">post-grad</div></div>
-          <p class="panel-sub">Especialização em Ensino de Ciências e Matemática</p>
+          <div class="panel-head"><div class="panel-title">em andamento</div><div class="panel-tag live">running</div></div>
+          <p class="panel-sub">iniciação científica e estágio</p>
           <div class="sup-list" style="margin-top: 10px;">
-            <div class="sup-item"><span class="yr">2024.2</span><span class="nm">Natalia Souza · Pesquisa &amp; Ensino de Física</span><span class="lvl">orient.</span></div>
-            <div class="sup-item"><span class="yr">2024.2</span><span class="nm">Gabriel Grube · Pesquisa &amp; Ensino de Física</span><span class="lvl">orient.</span></div>
-            <div class="sup-item"><span class="yr">2024.2</span><span class="nm">Sandro Azevedo · Estratégias paradidáticas</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">IC</span><span class="nm">Beatriz Papst · EEG e ansiedade</span><span class="lvl">PIBIC</span></div>
+            <div class="sup-item"><span class="yr">IC</span><span class="nm">Júlia Steinbach · EEG e ansiedade</span><span class="lvl">PIBIC</span></div>
+            <div class="sup-item"><span class="yr">IC</span><span class="nm">Fernanda Mattos · Detecção de smishing</span><span class="lvl">PIBITI</span></div>
+            <div class="sup-item"><span class="yr">IC</span><span class="nm">2 bolsistas · Ultrassom mamário</span><span class="lvl">PIBIC-EM</span></div>
+            <div class="sup-item"><span class="yr">Estágio</span><span class="nm">2 estudantes · Eng. Telecom</span><span class="lvl">orient.</span></div>
+          </div>
+          <div class="panel-title" style="margin-top: 18px;">especialização · concluídas em 2026</div>
+          <div class="sup-list" style="margin-top: 10px;">
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Walber Santarem · IA generativa na prática docente</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Tatiane Vieira · Ácidos e bases · metodologias ativas</span><span class="lvl">orient.</span></div>
+            <div class="sup-item"><span class="yr">2026</span><span class="nm">Eduardo Medeiros · Jogos no ensino de Química</span><span class="lvl">orient.</span></div>
           </div>
         </div>
 
         <div class="panel">
           <div class="panel-head"><div class="panel-title">totais consolidados</div><div class="panel-tag">summary</div></div>
-          <p class="panel-sub">2015 — presente</p>
+          <p class="panel-sub">2015 → 2026</p>
           <ul class="dl" style="margin-top: 10px;">
-            <li><span class="k">orientações graduação</span><span class="v accent" id="sup-grad">—</span></li>
-            <li><span class="k">orientações pós-graduação</span><span class="v accent" id="sup-pos">—</span></li>
-            <li><span class="k">bancas graduação</span><span class="v" id="banca-grad">—</span></li>
-            <li><span class="k">bancas pós-graduação</span><span class="v" id="banca-pos">—</span></li>
+            <li><span class="k">orientações graduação</span><span class="v accent" id="sup-grad">25</span></li>
+            <li><span class="k">orientações pós-graduação</span><span class="v accent" id="sup-pos">19</span></li>
+            <li><span class="k">bancas graduação</span><span class="v" id="banca-grad">62</span></li>
+            <li><span class="k">bancas pós-graduação</span><span class="v" id="banca-pos">27</span></li>
             <li><span class="k">bancas concurso público</span><span class="v">3</span></li>
-            <li><span class="k">iniciação científica</span><span class="v">12+</span></li>
-            <li><span class="k">estágios obrigatórios</span><span class="v">2</span></li>
+            <li><span class="k">iniciação científica</span><span class="v">17 + 5 em curso</span></li>
+            <li><span class="k">estágios</span><span class="v">4</span></li>
             <li><span class="k">monitorias</span><span class="v">1</span></li>
           </ul>
         </div>
@@ -976,6 +1011,7 @@ table.modtable td.kk {
           <ul class="dl" style="margin-top: 10px;">
             <li><span class="k">função</span><span class="v">Technical &amp; Community Judge</span></li>
             <li><span class="k">submissão</span><span class="v">Projeto C.AI</span></li>
+            <li><span class="k">também juiz</span><span class="v">Hackathon Pode Crer · 2024</span></li>
           </ul>
         </div>
         <div class="panel">
@@ -1012,11 +1048,12 @@ table.modtable td.kk {
           <div class="card-grid" style="margin-top: 10px;">
             <div class="card"><div class="top"><span>QUALIS A1</span><span class="ok">active</span></div><h4>Informatics in Education</h4><div class="meta">Vilnius University · ISSN 2335-8971 · desde 2025.1</div></div>
             <div class="card"><div class="top"><span>SYNCSCI</span><span class="ok">active</span></div><h4>RIMA</h4><div class="meta">Research on Intelligent Manufacturing &amp; Assembly · Singapore · desde 2024.2</div></div>
+            <div class="card"><div class="top"><span>EDITOR ASSOCIADO</span><span class="ok">active</span></div><h4>RTC · IFSC</h4><div class="meta">Revista Técnico-Científica do IFSC · Engenharias · desde 2026</div></div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-head"><div class="panel-title">carga de revisão · 2017—2026</div><div class="panel-tag">load</div></div>
+          <div class="panel-head"><div class="panel-title">carga de revisão · 2017 → 2026</div><div class="panel-tag">load</div></div>
           <p class="panel-sub">por veículo · revisões por convite editorial</p>
           <ul class="dl" style="margin-top: 6px;">
             <li><span class="k">ACM TOCE</span><span class="v">5</span></li>
@@ -1025,6 +1062,8 @@ table.modtable td.kk {
             <li><span class="k">Improving Schools · SAGE</span><span class="v">1</span></li>
             <li><span class="k">Educ. Research &amp; Eval. · Routledge</span><span class="v">1</span></li>
             <li><span class="k">Springer · Discover Education</span><span class="v">1</span></li>
+            <li><span class="k">RBIE</span><span class="v">2026</span></li>
+            <li><span class="k">Frontiers in Psychology</span><span class="v">2026</span></li>
             <li><span class="k">SBC · WEI/SBIE/EduComp/CIAED</span><span class="v">25+</span></li>
             <li><span class="k">CBIE · CSBC · BRACIS · LatinR · SBrT</span><span class="v">15+</span></li>
           </ul>
@@ -1036,19 +1075,21 @@ table.modtable td.kk {
         <p class="panel-sub">eventos com participação como TPC member, chair ou reviewer</p>
         <div class="grid-3" style="margin-top: 14px;">
           <ul class="dl">
-            <li><span class="k">EduComp · trilha 1 &amp; 2</span><span class="v">2024 · 2025 · 2026</span></li>
-            <li><span class="k">WEI / CSBC</span><span class="v">2022 chair · 2025 · 2026</span></li>
+            <li><span class="k">EduComp · trilha 1 &amp; 2</span><span class="v">2023 → 2026</span></li>
+            <li><span class="k">EduComp 2027 · trilha 4 Ensaios</span><span class="v accent">chair</span></li>
+            <li><span class="k">WEI / CSBC</span><span class="v">2022 chair · 2023 · 2025 · 2026</span></li>
             <li><span class="k">SBIE / CBIE</span><span class="v">2022 · 2024 · 2026</span></li>
             <li><span class="k">CIAED</span><span class="v">2025 · 2026</span></li>
           </ul>
           <ul class="dl">
             <li><span class="k">EAAI 2026 · AAAI</span><span class="v accent">TPC</span></li>
             <li><span class="k">2CIIAE Argentina</span><span class="v accent">TPC</span></li>
-            <li><span class="k">LatinR 2024 · 2025</span><span class="v">comitê + revisor</span></li>
+            <li><span class="k">LatinR 2024 · 2025 · 2026</span><span class="v">comitê + revisor</span></li>
+            <li><span class="k">SBrT 2026 · SBGames 2026</span><span class="v">revisor</span></li>
             <li><span class="k">CTD EduComp 2026</span><span class="v">TPC</span></li>
           </ul>
           <ul class="dl">
-            <li><span class="k">pareceres ad-hoc</span><span class="v accent">28+ editais</span></li>
+            <li><span class="k">pareceres ad-hoc</span><span class="v accent">28 editais</span></li>
             <li><span class="k">IFSC · IFRS · IFAL · IFPE</span><span class="v">externos</span></li>
             <li><span class="k">IFSUL · IFPR · IFC</span><span class="v">externos</span></li>
             <li><span class="k">FAPESC</span><span class="v">parecerista</span></li>
@@ -1073,23 +1114,28 @@ table.modtable td.kk {
           </div>
           <div style="color: var(--text-mute); font-size: 12px;">Câmpus São José · Portaria do(a) Reitor(a) Nº 833 de 13/03/2025</div>
           <ul class="dl" style="margin-top: 18px;">
-            <li><span class="k">anterior</span><span class="v">Coord. Curso Téc. Telecom · 2019—2021</span></li>
+            <li><span class="k">anterior</span><span class="v">Coord. Curso Téc. Telecom · 2019 → 2021</span></li>
           </ul>
         </div>
 
         <div class="panel">
           <div class="panel-head"><div class="panel-title">comissões &amp; conselhos vigentes</div><div class="panel-tag">multi</div></div>
-          <p class="panel-sub">designações ativas · 2025—2026</p>
+          <p class="panel-sub">designações ativas · dezembro de 2026</p>
           <ul class="dl" style="margin-top: 6px;">
             <li><span class="k">Conselho Editorial · IFSC</span><span class="v accent">titular</span></li>
+            <li><span class="k">CEPSH · Ética em Pesquisa</span><span class="v accent">membro e relator</span></li>
+            <li><span class="k">CPA · mandato 2026 → 2028</span><span class="v accent">rep. docente</span></li>
+            <li><span class="k">CEPE · 2025.2 → 2027.1</span><span class="v">suplente</span></li>
+            <li><span class="k">GT Diagnóstico do Uso de IA no IFSC</span><span class="v">membro</span></li>
             <li><span class="k">Colegiado · Eng. Telecomunicações</span><span class="v">titular</span></li>
             <li><span class="k">Colegiado · ADS</span><span class="v">titular</span></li>
             <li><span class="k">Comitê Técnico-Científico SJE</span><span class="v">membro</span></li>
-            <li><span class="k">Comissão Heteroidentificação</span><span class="v">membro</span></li>
-            <li><span class="k">Resp. Lab Comunicações sem Fio</span><span class="v">titular</span></li>
-            <li><span class="k">CEPSH · Relatoria</span><span class="v">relator</span></li>
+            <li><span class="k">LabIC · Iniciação Científica</span><span class="v">responsável</span></li>
+            <li><span class="k">Espaço INOVA</span><span class="v">responsável</span></li>
+            <li><span class="k">Lab. Comunicações sem Fio</span><span class="v">responsável</span></li>
+            <li><span class="k">Almoxarifado de Telecom</span><span class="v">responsável</span></li>
             <li><span class="k">NEABI</span><span class="v">membro</span></li>
-            <li><span class="k">Comissão Eleitoral CONSUP</span><span class="v">membro</span></li>
+            <li><span class="k">Comissão Heteroidentificação</span><span class="v">membro</span></li>
           </ul>
         </div>
       </div>
@@ -1106,6 +1152,9 @@ table.modtable td.kk {
         <div class="panel-head"><div class="panel-title">linha do tempo · principais eventos</div><div class="panel-tag">history</div></div>
         <p class="panel-sub">apresentações, tutoriais e participações em mesas</p>
         <div class="tl" style="margin-top: 14px;">
+          <div class="tl-item"><div class="yr">2026 · SNCT</div><div><div class="ttl">23ª SNCT e 8ª MCC · Ciência delas</div><div class="meta">IFSC Câmpus São José · 26 a 30/10/2026 · coordenação do evento de extensão</div></div></div>
+          <div class="tl-item"><div class="yr">2026 · SBrT</div><div><div class="ttl">XLIV SBrT · Salvador-BA</div><div class="meta">2 artigos: botnets em tráfego IoT e classificação de mamografias</div></div></div>
+          <div class="tl-item"><div class="yr">2026 · CSBC</div><div><div class="ttl">CSBC 2026 · Gramado-RS</div><div class="meta">WEI · Pensamento Crítico na aprendizagem de programação</div></div></div>
           <div class="tl-item"><div class="yr">2026 · I SEM IA</div><div><div class="ttl">Mesa redonda · IFSC SJE</div><div class="meta">I Seminário de IA Generativa · melhores práticas em sala de aula</div></div></div>
           <div class="tl-item"><div class="yr">2025 · CSBC</div><div><div class="ttl">CSBC 2025 · Maceió-AL</div><div class="meta">WEI (2 artigos) · CTD finalista · Concurso de Tese SBC</div></div></div>
           <div class="tl-item"><div class="yr">2025 · EduComp</div><div><div class="ttl">EduComp 2025 · Juiz de Fora-MG</div><div class="meta">3º lugar Concurso de Tese · Lab. Ideias (PseudocodeLab e Java-Judge-OO)</div></div></div>
@@ -1125,7 +1174,7 @@ table.modtable td.kk {
     <section id="formacao">
       <div class="sec-head">
         <h3><span class="num">11.</span> Formação <span class="slash">/</span><span class="en">education</span></h3>
-        <div class="meta">phd · msc · 4 espec. · bsc</div>
+        <div class="meta">2 pós-doc · phd · msc · 4 espec. · bsc</div>
       </div>
 
       <div class="panel">
@@ -1139,21 +1188,22 @@ table.modtable td.kk {
             </tr>
           </thead>
           <tbody>
-            <tr><td class="k">2025 →</td><td class="kk">Pós-Doutorado · Educação</td><td>UFSC · PPGE — Jogos eletrônicos e educação · em andamento</td></tr>
-            <tr><td class="k">2024</td><td class="kk">Doutorado · Ciência da Computação</td><td>UFSC · INE/PPGCC — Tese: Estratégias para o Ensino de ML para estudantes em vulnerabilidade social</td></tr>
+            <tr><td class="k">2026 →</td><td class="kk">Pós-Doutorado · Engenharia Elétrica</td><td>UFSC · PPGEEL / SpaceLab · Comunicações espaciais e segmento terrestre · 08/2026 a 08/2027</td></tr>
+            <tr><td class="k">2025 → 2026</td><td class="kk">Pós-Doutorado · Educação</td><td>UFSC · PPGE · Jogos eletrônicos e educação · concluído</td></tr>
+            <tr><td class="k">2024</td><td class="kk">Doutorado · Ciência da Computação</td><td>UFSC · INE/PPGCC · Tese: Estratégias para o Ensino de ML para estudantes em vulnerabilidade social</td></tr>
             <tr><td class="k">2014</td><td class="kk">Mestrado · Telecomunicações</td><td>INATEL · GMM-UBM &amp; HMM · técnica VTLN para locutores crianças</td></tr>
             <tr><td class="k">2018</td><td class="kk">Espec. em Engenharia de Sistemas</td><td>ESAB · lato sensu</td></tr>
             <tr><td class="k">2017</td><td class="kk">Espec. em Redes de Computadores</td><td>ESAB · lato sensu</td></tr>
             <tr><td class="k">2017</td><td class="kk">MBA em Análise &amp; Telecom</td><td>ESAB</td></tr>
             <tr><td class="k">2015</td><td class="kk">Espec. em Sistemas de Telecomunicações</td><td>ESAB · lato sensu</td></tr>
-            <tr><td class="k">2010</td><td class="kk">Engenharia Elétrica · Telemática</td><td>UNISUL — Universidade do Sul de Santa Catarina</td></tr>
+            <tr><td class="k">2010</td><td class="kk">Engenharia Elétrica · Telemática</td><td>UNISUL · Universidade do Sul de Santa Catarina</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <footer class="foot">
-      <div>Hosted on GitHub Pages — academic dashboard v3.0</div>
+      <div>Hosted on GitHub Pages · academic dashboard v3.1</div>
       <div><a href="https://rmayormartins.github.io/" target="_blank">rmayormartins.github.io</a></div>
     </footer>
 
@@ -1185,7 +1235,7 @@ new Chart(document.getElementById('chartCourses'), {
   type: 'doughnut',
   data: {
     labels: ['Eng. Telecomunicações · 290/1290','Téc. Integrado Telecom · 608','Análise e Des. Sistemas · 786','Téc. Subseq. Telecom · 111','Sup. Tec. Sist. Telecom · 207','Téc. Telecom · redes · 125','FIC EAD IA Generativa · 2026'],
-    datasets: [{ data: [9, 6, 3, 2, 2, 1, 2], backgroundColor: PAL, borderColor: '#fff', borderWidth: 2, hoverOffset: 6 }]
+    datasets: [{ data: [11, 6, 3, 2, 2, 1, 2], backgroundColor: PAL, borderColor: '#fff', borderWidth: 2, hoverOffset: 6 }]
   },
   options: { maintainAspectRatio: false, cutout: '62%', plugins: { legend: { position: 'right', labels: { font: { size: 10 }, color: INK } } } }
 });
@@ -1194,7 +1244,8 @@ const subjects = [
   ['Antenas e Propagação', 11], ['Circuitos de Rádio Frequência', 8], ['Radiotransmissão', 8],
   ['Sistemas de Telecomunicações', 5], ['Projeto Integrador 1', 4], ['Comunicações Sem Fio', 2],
   ['Cabeamento Estruturado', 2], ['Inst. Equip. de Redes', 2], ['Programação 1', 2],
-  ['Programação Orientada a Objetos', 2], ['Pensamento Comp. e Algoritmos', 2], ['Intro Ciência de Dados & ML', 2],
+  ['Programação Orientada a Objetos', 2], ['Pensamento Comp. e Algoritmos', 2], ['Intro Ciência de Dados & ML', 3],
+  ['Trabalho de Conclusão de Curso', 2], ['Projeto Integrador 3', 2],
   ['Economia para Engenharia', 1], ['Administração para Engenharia', 1], ['Princípios de Telecomunicações', 1],
   ['Redes de Computadores', 1], ['Telefonia IP', 1], ['Projetos de Redes Metálicas', 1],
   ['Análise de Circuitos 2', 1], ['Telefonia 1', 1], ['História da IA · FIC', 1], ['IA na Educação · FIC', 1]
@@ -1214,14 +1265,14 @@ new Chart(document.getElementById('chartSubjects'), {
     indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } },
     scales: {
       x: { grid: { color: LINE }, ticks: { color: INK_LOW, stepSize: 1 } },
-      y: { grid: { display: false }, ticks: { color: INK, font: { size: 10 } } }
+      y: { grid: { display: false }, ticks: { color: INK, font: { size: 10 }, autoSkip: false } }
     }
   }
 });
 
 const prodType = {
-  labels: ['Artigos', 'Divulgação Científica', 'Relatórios Técnicos', 'Livros', 'Capítulos de Livro', 'Tutoriais (Eventos)', 'Software · Reg. PI'],
-  data:   [   45,                7,                       4,             3,           2,                   2,                  1]
+  labels: ['Periódicos', 'Eventos', 'Capítulos', 'Livros', 'Software reg.', 'Software'],
+  data:   [14, 41, 3, 2, 1, 48]
 };
 new Chart(document.getElementById('chartProdType'), {
   type: 'doughnut',
@@ -1229,7 +1280,7 @@ new Chart(document.getElementById('chartProdType'), {
   options: { maintainAspectRatio: false, cutout: '62%', plugins: { legend: { position: 'right', labels: { font: { size: 10 }, color: INK } } } }
 });
 
-const qualis = { labels: ['A1','A2','A3','A4','B1','B2','B3','B4','B5','sem'], data: [11,1,5,8,1,1,4,3,2,12] };
+const qualis = { labels: ['A1','A2','A3','A4','B1','B2','B3','B4','B5','sem'], data: [9, 0, 3, 12, 0, 0, 6, 3, 2, 20] };
 new Chart(document.getElementById('chartQualis'), {
   type: 'bar',
   data: {
@@ -1242,12 +1293,12 @@ new Chart(document.getElementById('chartQualis'), {
   },
   options: {
     maintainAspectRatio: false, plugins: { legend: { display: false } },
-    scales: { x: { grid: { display: false }, ticks: { color: INK } }, y: { grid: { color: LINE }, ticks: { color: INK_LOW, stepSize: 2 } } }
+    scales: { x: { grid: { display: false }, ticks: { color: INK, font: { size: 9 }, autoSkip: false, maxRotation: 0 } }, y: { grid: { color: LINE }, ticks: { color: INK_LOW, stepSize: 4 } } }
   }
 });
 
-const yearLabels = ['2014','2015','2016','2017','2018','2019','2020','2021','2022','2023','2024','2025','2026*'];
-const yearData   = [   2,    2,    7,    5,    5,    0,    4,    1,    9,   11,    6,   14,    7];
+const yearLabels = ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"];
+const yearData   = [2, 2, 7, 5, 4, 1, 1, 2, 3, 10, 5, 12, 6];
 new Chart(document.getElementById('chartYears'), {
   type: 'bar',
   data: {
@@ -1259,25 +1310,27 @@ new Chart(document.getElementById('chartYears'), {
   },
   options: {
     maintainAspectRatio: false,
-    plugins: { legend: { position: 'top', align: 'end' }, tooltip: { callbacks: { afterLabel: ctx => ctx.label === '2026*' ? ' (em andamento)' : null } } },
+    plugins: { legend: { position: 'top', align: 'end' } },
     scales: { x: { grid: { display: false }, ticks: { color: INK } }, y: { grid: { color: LINE }, ticks: { color: INK_LOW, stepSize: 2 }, beginAtZero: true } }
   }
 });
 
 new Chart(document.getElementById('chartProj'), {
   type: 'doughnut',
-  data: { labels: ['Pesquisa', 'Extensão'], datasets: [{ data: [16, 8], backgroundColor: ['#267CB9','#e8a93e'], borderColor: '#fff', borderWidth: 2, hoverOffset: 6 }] },
+  data: { labels: ['Pesquisa', 'Extensão'], datasets: [{ data: [28, 12], backgroundColor: ['#267CB9','#e8a93e'], borderColor: '#fff', borderWidth: 2, hoverOffset: 6 }] },
   options: { maintainAspectRatio: false, cutout: '64%', plugins: { legend: { position: 'bottom', labels: { color: INK } } } }
 });
 
-const supYears = ['2017','2018','2019','2021','2022','2023','2024','2025','2026'];
-const supGrad  = [   4,    8,    1,    0,    4,    1,    1,    2,    2];
-const supPos   = [   0,    6,    0,    0,    0,    0,    0,    6,    0];
+const supYears = ["2015", "2016", "2017", "2018", "2019", "2020", "2022", "2025", "2026"];
+const supGrad  = [2, 0, 4, 5, 0, 0, 3, 4, 7];
+const supPos   = [0, 0, 0, 5, 2, 0, 0, 9, 3];
+const supIC    = [0, 2, 5, 6, 0, 2, 0, 1, 6];
 new Chart(document.getElementById('chartSupYears'), {
   type: 'bar',
   data: { labels: supYears, datasets: [
-    { label: 'graduação', data: supGrad, backgroundColor: '#267CB9', borderRadius: 2, stack: 's' },
-    { label: 'pós-graduação', data: supPos, backgroundColor: '#8e6cb3', borderRadius: 2, stack: 's' }
+    { label: 'TCC', data: supGrad, backgroundColor: '#267CB9', borderRadius: 2, stack: 's' },
+    { label: 'pós-graduação', data: supPos, backgroundColor: '#8e6cb3', borderRadius: 2, stack: 's' },
+    { label: 'iniciação científica', data: supIC, backgroundColor: '#e8a93e', borderRadius: 2, stack: 's' }
   ] },
   options: {
     maintainAspectRatio: false, plugins: { legend: { position: 'top', align: 'end' } },
@@ -1285,9 +1338,9 @@ new Chart(document.getElementById('chartSupYears'), {
   }
 });
 
-const bancaYears = ['2015','2017','2018','2019','2021','2022','2023','2024','2025','2026'];
-const bancaGrad  = [   4,    7,   11,    3,    2,    7,    4,    5,    8,    2];
-const bancaPos   = [   0,    0,    0,    1,    0,    0,    0,    9,    7,    1];
+const bancaYears = ["2015", "2017", "2018", "2019", "2021", "2022", "2023", "2024", "2025", "2026"];
+const bancaGrad  = [5, 6, 7, 3, 2, 9, 4, 7, 10, 9];
+const bancaPos   = [0, 0, 1, 5, 0, 0, 0, 7, 10, 4];
 new Chart(document.getElementById('chartBancaYears'), {
   type: 'bar',
   data: { labels: bancaYears, datasets: [
@@ -1302,17 +1355,17 @@ new Chart(document.getElementById('chartBancaYears'), {
 
 const totalProd = prodType.data.reduce((a,b)=>a+b, 0);
 const totalA1 = qualis.data[0];
-const totalSup = supGrad.reduce((a,b)=>a+b,0) + supPos.reduce((a,b)=>a+b,0);
+const totalSup = supGrad.reduce((a,b)=>a+b,0) + supPos.reduce((a,b)=>a+b,0) + supIC.reduce((a,b)=>a+b,0);
 const totalBanca = bancaGrad.reduce((a,b)=>a+b,0) + bancaPos.reduce((a,b)=>a+b,0);
 
 document.getElementById('kpi-prod').textContent = totalProd;
 document.getElementById('kpi-a1').textContent = totalA1;
 document.getElementById('kpi-sup').textContent = totalSup;
 document.getElementById('kpi-banca').textContent = totalBanca;
-document.getElementById('kpi-proj').textContent = 24;
-document.getElementById('kpi-ad').textContent = '60+';
+document.getElementById('kpi-proj').textContent = 40;
+document.getElementById('kpi-ad').textContent = '70+';
 
-document.getElementById('prod-counter').textContent = totalProd + ' produções · ' + yearData.reduce((a,b)=>a+b,0) + ' entregas indexadas';
+document.getElementById('prod-counter').textContent = yearData.reduce((a,b)=>a+b,0) + ' publicações · 49 softwares · 419 citações (Scholar)';
 document.getElementById('sup-counter').textContent = totalSup + ' orientações · ' + totalBanca + ' bancas';
 
 document.getElementById('sup-grad').textContent = supGrad.reduce((a,b)=>a+b,0);
