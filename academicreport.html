@@ -681,7 +681,7 @@ table.modtable td.kk {
 
     <!-- ========== KPI GRID ========== -->
     <div class="kpi-grid">
-      <div class="kpi"><div class="lbl">produção total</div><div class="val" id="kpi-prod">109</div><div class="sub">artigos · livros · cap · sw</div></div>
+      <div class="kpi"><div class="lbl">produção total</div><div class="val" id="kpi-prod">110</div><div class="sub">artigos · livros · cap · sw</div></div>
       <div class="kpi"><div class="lbl">qualis A1</div><div class="val" id="kpi-a1">9</div><div class="sub">publicados · +2 submetidos</div></div>
       <div class="kpi"><div class="lbl">orientações</div><div class="val" id="kpi-sup">66</div><div class="sub">grad + pós + IC</div></div>
       <div class="kpi"><div class="lbl">bancas</div><div class="val" id="kpi-banca">89</div><div class="sub">grad + pós</div></div>
@@ -1271,7 +1271,7 @@ new Chart(document.getElementById('chartSubjects'), {
 
 const prodType = {
   labels: ['Periódicos', 'Eventos', 'Capítulos', 'Livros', 'Software reg.', 'Software'],
-  data:   [14, 41, 3, 2, 1, 48]
+  data:   [15, 41, 3, 2, 1, 48]
 };
 new Chart(document.getElementById('chartProdType'), {
   type: 'doughnut',
@@ -1279,7 +1279,7 @@ new Chart(document.getElementById('chartProdType'), {
   options: { maintainAspectRatio: false, cutout: '62%', plugins: { legend: { position: 'right', labels: { font: { size: 10 }, color: INK } } } }
 });
 
-const qualis = { labels: ['A1','A2','A3','A4','B1','B2','B3','B4','B5','sem'], data: [9, 0, 3, 12, 0, 0, 6, 3, 2, 20] };
+const qualis = { labels: ['A1','A2','A3','A4','B1','B2','B3','B4','B5','sem'], data: [9, 0, 3, 13, 0, 0, 6, 3, 2, 20] };
 new Chart(document.getElementById('chartQualis'), {
   type: 'bar',
   data: {
@@ -1297,7 +1297,7 @@ new Chart(document.getElementById('chartQualis'), {
 });
 
 const yearLabels = ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"];
-const yearData   = [2, 2, 7, 5, 4, 1, 1, 2, 3, 10, 5, 12, 6];
+const yearData   = [2, 2, 7, 5, 4, 1, 1, 2, 3, 10, 5, 12, 7];
 new Chart(document.getElementById('chartYears'), {
   type: 'bar',
   data: {
